@@ -1,4 +1,4 @@
-MVP - Feature List
+MVP - Feature List for *Redacted*
 
 ### 1. New account creation, log in, log out
 

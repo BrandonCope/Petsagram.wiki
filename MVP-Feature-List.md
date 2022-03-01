@@ -27,7 +27,7 @@ MVP - Feature List for *Redacted*
    - If user clicks the like button, they will be prompted to login/signup
 
 ### 4. Comments
- - Logged-in Users:
+ - Logged-in Users can:
    - comment on an Image/Post
    - read comments on an Image/Post
    - edit their comments

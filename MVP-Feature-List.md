@@ -8,6 +8,7 @@ MVP - Feature List for *Redacted*
 
 
 ### 2. Images/Posts
+
  - Logged-in Users can:
    - post Images
    - read theirs and other users Images/Post
@@ -18,6 +19,7 @@ MVP - Feature List for *Redacted*
     - view a person Images/Post and its details page if they have the URL.
 
 ### 3. Likes
+
  - Logged-in Users can:
    - set an image to liked
    - unlike an image they have liked
@@ -27,6 +29,7 @@ MVP - Feature List for *Redacted*
    - If user clicks the like button, they will be prompted to login/signup
 
 ### 4. Comments
+
  - Logged-in Users can:
    - comment on an Image/Post
    - read comments on an Image/Post
@@ -37,6 +40,7 @@ MVP - Feature List for *Redacted*
    - read other users comments
 
 ### 5. Follows and Feeds
+
  - Logged-in Users can:
    - follow other users
    - unfollow other users

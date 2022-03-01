@@ -16,7 +16,7 @@ MVP - Feature List for *Redacted*
    - delete their Images/Post
 
   - Logged-out User can:
-    - view a person Images/Post and its details page if they have the URL.
+    - view a users profile page with their images/post and its details page if they have the URL
 
 ### 3. Likes
 

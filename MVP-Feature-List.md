@@ -8,22 +8,22 @@ MVP - Feature List for *Redacted*
 
 
 ### 2. Images/Posts
- - Logged-in Users can
+ - Logged-in Users can:
    - post Images
    - read theirs and other users Images/Post
    - edit their Images/Post
    - delete their Images/Post
 
-  - Logged-out User can
+  - Logged-out User can:
     - view a person Images/Post and its details page if they have the URL.
 
 ### 3. Likes
- - Logged-in Users can
+ - Logged-in Users can:
    - set an image to liked
    - unlike an image they have liked
    - view their liked images on a separate page
 
- - Logged-out Users
+ - Logged-out Users:
    - If user clicks the like button, they will be prompted to login/signup
 
 ### 4. Comments
@@ -41,8 +41,7 @@ MVP - Feature List for *Redacted*
    - follow other users
    - unfollow other users
    - see who they are following and who are following them.
-
-   - will also have a photo feed of users they have followed
+   - also have a photo feed of users they have followed
 
 
 

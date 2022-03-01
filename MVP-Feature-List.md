@@ -29,8 +29,11 @@ MVP - Feature List for *Redacted*
 ### 4. Comments
  - Logged-in Users
    - Can comment on an Image/Post
+   - Can read comments on an Image/Post
    - Can edit their comments
    - Can delete their comments
+ - Logged-out Users
+   - Can read other users comments
 
 ### 5. Follows and Feeds
  - Logged-in Users

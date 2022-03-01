@@ -4,7 +4,7 @@ This project is based off of [Instagram](https://www.instagram.com/)
 
 redacted, a [Instagram](https://www.instagram.com/) clone, is a social media, platform that allows people to share their memories to the masses.
 
-## [Feature List] (https://github.com/BrandonCope/insta_clone/wiki/MVP-Feature-List)
+## [Feature List](https://github.com/BrandonCope/insta_clone/wiki/MVP-Feature-List)
 
 List of features needed for the Minimum Viable Product (MVP) and its CRUD features
 

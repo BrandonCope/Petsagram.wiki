@@ -53,18 +53,6 @@
 - `user_id` references `users` Table
 - `image_id` references `images` Table
 
-## likes
-| column name | data type | details |
-| ----------- | ----------- | -----------|
-| id | integer | not null, primary key |
-| user_id | int | not null, foreign key |
-| image_id | int | not null, foreign key |
-| createdAt | datetime | not null |
-| updatedAt | datetime | not null |
-
-- `user_id` references `users` Table
-- `image_id` references `images` Table
-
 ## Following Feed
 | column name | data type | details |
 | ----------- | ----------- | -----------|

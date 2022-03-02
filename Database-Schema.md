@@ -22,7 +22,7 @@
 | id | integer | not null, primary key  |
 | image | string | not null |
 | summary | string | not null |
-| user_id | int | not null, foreign key|
+| user_id | integer | not null, foreign key|
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
@@ -33,8 +33,8 @@
 | ----------- | ----------- | -----------|
 | id | integer | not null, primary key  |
 | content | string | not null |
-| user_id | int | not null, foreign key  |
-| image_id | int | not null, foreign key  |
+| user_id | integer | not null, foreign key  |
+| image_id | integer | not null, foreign key  |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
@@ -45,8 +45,8 @@
 | column name | data type | details |
 | ----------- | ----------- | -----------|
 | id | integer | not null, primary key |
-| user_id | int | not null, foreign key |
-| image_id | int | not null, foreign key |
+| user_id | integer | not null, foreign key |
+| image_id | integer | not null, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
@@ -57,8 +57,8 @@
 | column name | data type | details |
 | ----------- | ----------- | -----------|
 | id | integer | not null, primary key |
-| host_id | int | not null, foreign key |
-| follower_id | int | not null, foreign key |
+| host_id | integer | not null, foreign key |
+| follower_id | integer | not null, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 

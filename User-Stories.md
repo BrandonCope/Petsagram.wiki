@@ -40,3 +40,19 @@ On the modal, there will be a link that brings me to the login form.
  - The inputs for pictures and bio will be required, if they are left empty error message will appear above the form stating if there are form errors
  - To exit out of the form page without submitting there will be a home button for me to exit out of the form component.
 
+## View Image/Post
+ - As a user I want to be able to see my own as well as other users' images/posts. I want to be able to see what memories that other users are sharing as well as other users can see what memories I am sharing. 
+
+### Acceptance Criteria: 
+
+ - When I am on my homepage I will have a personal photo feed of people I am following as well as a public photo feed of people I can discover that I have yet to follow.
+ - I can also navigate into a person's profile page where a grid of pictures will be listed and if I click on one of the pictures, its details page will appear as a modal with its description, picture and comments
+
+##3 Edit Image/Post
+ - As a user I want to be able to edit my own Images/posts in case I make a mistake or typo.
+
+### Acceptance Criteria:
+ - On the details image page, there will be a settings button where it will open a menu with a button to edit.
+ - Once clicked on edit it should show up a form that's similar to adding an Image but will have the information already filled out with its information from the database.
+ - It will have the same error handling as posting an image.
+ - If you no longer want to edit you will click outside of the modal to cancel.

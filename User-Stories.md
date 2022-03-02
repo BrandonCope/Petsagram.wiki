@@ -66,7 +66,7 @@ On the modal, there will be a link that brings me to the login form.
  - On the details image page, there will be a settings button where when open there will be a button to delete.
  - When the delete button is clicked a confirm modal will pop up with a button to confirm. 
  - If a user decides to no longer delete a post after clicking on the delete button the will be a button to cancel or a user can click outside of the modal to cancel the confirm modal.
-
+---------------------------------------------------------------------------------------------------------------------------------------------------------
 # Likes
 
 ## Like Images
@@ -97,5 +97,46 @@ On the modal, there will be a link that brings me to the login form.
 ### Acceptance Criteria:
 
  - I can see an empty heart to click and like the image. If I click the heart button I am prompted to login/signup modal
-
+---------------------------------------------------------------------------------------------------------------------------------------------------------
 # Comments
+
+## Post comment/s on am Image/Post
+
+ - As a logged in user, I would like to click on a photo and see an empty text area underneath it where I can type out my comment and submit it.
+ - As a logged in user, I would like to add multiple comments if I feel necessary.
+
+### Acceptance Criteria:
+ - When viewing from a feed each post will have a text field under it that will have a text field as well as a button to submit
+ - When viewing from an Image/Post's detail page on the right where the comments are located, the bottom of the page will have a text area field as well as a submit button to allow users to comment
+
+## Read comment/s on a photo
+ - As a logged-in user, I would like to be able to view the comments that people leave on my posts and other users’ posts, so that I can see their reactions and opinions.
+
+### Acceptance Criteria:
+
+ - Underneath a posted image in the feed, there is a section for comments, where I can read the comments left by other users.
+ - On an image’s details page, there is a section for comments to the right, where I can read the comments left by other users.
+
+## Edit comment/s on a photo
+
+ - As a registered and logged-in user, I want to be able to edit a comment that I previously created, so that I can correct any mistakes or clarify what I wrote.
+
+### Acceptance Criteria:
+
+ - There will be an edit button near the comment that I wrote.
+ - When I click the edit button, a modal form will appear, prepopulated with the text of my comment.
+ - I can edit the content of my comment and click submit to update it.
+
+## Delete comment/s on a photo
+
+ - As a logged in user, I would like to delete comments that I have posted.
+
+### Acceptance Criteria:
+ - I can see a delete button that is clearly associated with my posted comment.
+ - When I click the button to delete, I should be prompted with a modal form to confirm I want to delete.
+ - The confirm modal will ask me if I want to delete, along with buttons that confirm delete, or cancel.
+ - If I confirm the delete, my specified comment will be deleted, and dynamically removed from the feed.
+ - If I click cancel or click outside of the modal, the modal closes and the comment is not deleted.
+
+ 
+

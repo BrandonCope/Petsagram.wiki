@@ -48,7 +48,7 @@ On the modal, there will be a link that brings me to the login form.
  - When I am on my homepage I will have a personal photo feed of people I am following as well as a public photo feed of people I can discover that I have yet to follow.
  - I can also navigate into a person's profile page where a grid of pictures will be listed and if I click on one of the pictures, its details page will appear as a modal with its description, picture and comments
 
-##3 Edit Image/Post
+## Edit Image/Post
  - As a user I want to be able to edit my own Images/posts in case I make a mistake or typo.
 
 ### Acceptance Criteria:
@@ -56,3 +56,15 @@ On the modal, there will be a link that brings me to the login form.
  - Once clicked on edit it should show up a form that's similar to adding an Image but will have the information already filled out with its information from the database.
  - It will have the same error handling as posting an image.
  - If you no longer want to edit you will click outside of the modal to cancel.
+
+## Delete Image/Post
+ - As a user I want to be able to delete Images/posts I have made in case I had accidentally posted the wrong image or just no longer want that post.
+
+### Acceptance Criteria:
+
+ - On the details image page, there will be a settings button where when open there will be a button to delete.
+ - When the delete button is clicked a confirm modal will pop up with a button to confirm. 
+ - If a user decides to no longer delete a post after clicking on the delete button the will be a button to cancel or a user can click outside of the modal to cancel the confirm modal.
+
+
+

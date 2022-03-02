@@ -37,8 +37,8 @@ On the modal, there will be a link that brings me to the login form.
 
 ### Acceptance Criteria:
  - There will be a button on the nav bar so when I click it, it will bring me to the form component that will have the necessary inputs for me to make a post.
- - In the modal or component there will be a button for me to submit my Image/post
- - The inputs for pictures and bio will be required, if they are left empty error message will appear above the form stating if there are form errors
+ - In the modal or component there will be a button for me to submit my Image/post.
+ - The inputs for pictures and bio will be required, if they are left empty error message will appear above the form stating if there are form errors.
  - To exit out of the form page without submitting there will be a home button for me to exit out of the form component.
 
 ## View Image/Post
@@ -47,7 +47,7 @@ On the modal, there will be a link that brings me to the login form.
 ### Acceptance Criteria: 
 
  - When I am on my homepage I will have a personal photo feed of people I am following as well as a public photo feed of people I can discover that I have yet to follow.
- - I can also navigate into a person's profile page where a grid of pictures will be listed and if I click on one of the pictures, its details page will appear as a modal with its description, picture and comments
+ - I can also navigate into a person's profile page where a grid of pictures will be listed and if I click on one of the pictures, its details page will appear as a modal with its description, picture and comments.
 
 ## Edit Image/Post
  - As a user I want to be able to edit my own Images/posts in case I make a mistake or typo.
@@ -70,7 +70,7 @@ On the modal, there will be a link that brings me to the login form.
 # Likes
 
 ## Like Images
- - As a logged in user, I want to like my favorite images
+ - As a logged in user, I want to like my favorite images.
 
 ### Acceptance Criteria:
  - I can see a clickable hollowed heart that is viewable below an image in any list feed. 
@@ -96,7 +96,7 @@ On the modal, there will be a link that brings me to the login form.
 
 ### Acceptance Criteria:
 
- - I can see an empty heart to click and like the image. If I click the heart button I am prompted to login/signup modal
+ - I can see an empty heart to click and like the image. If I click the heart button I am prompted to login/signup modal.
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 # Comments
 
@@ -107,7 +107,7 @@ On the modal, there will be a link that brings me to the login form.
 
 ### Acceptance Criteria:
  - When viewing from a feed each post will have a text field under it that will have a text field as well as a button to submit
- - When viewing from an Image/Post's detail page on the right where the comments are located, the bottom of the page will have a text area field as well as a submit button to allow users to comment
+ - When viewing from an Image/Post's detail page on the right where the comments are located, the bottom of the page will have a text area field as well as a submit button to allow users to comment.
 
 ## Read comment/s on a photo
  - As a logged-in user, I would like to be able to view the comments that people leave on my posts and other users’ posts, so that I can see their reactions and opinions.
@@ -137,6 +137,24 @@ On the modal, there will be a link that brings me to the login form.
  - The confirm modal will ask me if I want to delete, along with buttons that confirm delete, or cancel.
  - If I confirm the delete, my specified comment will be deleted, and dynamically removed from the feed.
  - If I click cancel or click outside of the modal, the modal closes and the comment is not deleted.
+---------------------------------------------------------------------------------------------------------------------------------------------------------
 
+# Follows/Feed
+
+## Follow
+ - As a logged in user, I would like to able to click Follow button on another user, so I can start seeing their photos in my Following Feed.
+ - As a non-logged in user, I would like to be prompted to either sign-up or log-in if I hit the Follow button.
+
+### Acceptance Criteria:
+ - If I click Follow, I would get a visual confirmation when the button turns to Unfollow.
+ - If I am not logged in, a modal will pop up asking to sign-up or log-in.
  
+## Unfollow
+ - As a logged in user, I would like to be able to click Unfollow on a user that I am already following, so I can remove their photos from my Following Feed.
+ - As a non-logged in user, I would like all accounts to have a Follow button that will prompt me to either sign-up or log-in.
 
+### Acceptance Criteria:
+ - If I click Unfollow, I would get a reconfirmation, asking if I am sure to unfollow this person, giving 2 two options of clicking no or yes. 
+   - If I click yes, exits out of the modal and the button turns back to Follow.
+   - If I click no, exits out of the modal and the button stays Unfollow.
+ - If I am not logged in, all Follow buttons will pop up a modal asking to sign-up or log-in.

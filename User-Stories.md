@@ -28,6 +28,7 @@ On the modal, there will be a link that brings me to the login form.
 ### Acceptance Criteria:
  - In the nav bar, there will be a dropdown menu, with an option to log out.
  - When I click the logout button, I will be logged out of my account and redirected to the login form page.
+---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 # Images/Posts
 
@@ -96,3 +97,5 @@ On the modal, there will be a link that brings me to the login form.
 ### Acceptance Criteria:
 
  - I can see an empty heart to click and like the image. If I click the heart button I am prompted to login/signup modal
+
+# Comments

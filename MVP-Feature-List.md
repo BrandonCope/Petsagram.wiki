@@ -23,8 +23,7 @@ MVP - Feature List for *Redacted*
  - Logged-in Users can:
    - set an image to liked
    - unlike an image they have liked
-   - view their liked images on a separate page
-
+  
  - Logged-out Users:
    - If user clicks the like button, they will be prompted to login/signup
 

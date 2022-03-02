@@ -1,4 +1,4 @@
-MVP - Feature List for *Redacted*
+MVP - Feature List for Petsagram
 
 ### 1. New account creation, log in, log out
 

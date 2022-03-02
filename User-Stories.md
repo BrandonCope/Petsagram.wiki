@@ -158,3 +158,18 @@ On the modal, there will be a link that brings me to the login form.
    - If I click yes, exits out of the modal and the button turns back to Follow.
    - If I click no, exits out of the modal and the button stays Unfollow.
  - If I am not logged in, all Follow buttons will pop up a modal asking to sign-up or log-in.
+
+## Following Feed
+ - As a logged in user, I would like for my Following Feed to only consist of photos from people that I follow, no random people and no random public figures.
+ - As a non-logged in user, this feed would be inaccessible to me so I would to be prompted to sign-up or log-in
+
+### Acceptance Criteria:
+ - Following Feed button should take me to a feed with recent photos from users that I follow.
+ - Following Feed button would pop up a modal asking to sign-up or log-in if I am not logged in.
+## Public Feed
+ - As a logged in user, I would like for the Public Feed button to show any popular public figures’ photos, regardless if I’m following them or not.
+
+### Acceptance Criteria:
+ - Public Feed button should take me to a feed that consist of photos from accounts that are public and popular
+
+ 

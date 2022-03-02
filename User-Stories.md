@@ -66,5 +66,33 @@ On the modal, there will be a link that brings me to the login form.
  - When the delete button is clicked a confirm modal will pop up with a button to confirm. 
  - If a user decides to no longer delete a post after clicking on the delete button the will be a button to cancel or a user can click outside of the modal to cancel the confirm modal.
 
+# Likes
 
+## Like Images
+ - As a logged in user, I want to like my favorite images
 
+### Acceptance Criteria:
+ - I can see a clickable hollowed heart that is viewable below an image in any list feed. 
+ - When I click the heart, the image will be set as liked and the heart becomes filled.
+
+## Unlike Images
+ - As a logged in user, I want to unlike my liked images.
+
+### Acceptance Criteria:
+ - I can see a clickable filled heart that is viewable below an image in any list feed, if I have like that image.
+ - When I click the heart, the image’s liked status is returned to the default status, and the heart will become hollowed.
+
+## View Liked Images
+ - As a logged in user, I want to view all of my liked images. 
+
+### Acceptance Criteria:
+
+ - I can view all of my liked images from a favorites folder. 
+ - The folder will display a list feed of all images that I have liked and will be indicated with the filled in heart button.
+
+### Logged out user
+ - As a logged out user, I can see the opportunity to like favorite images, however I cannot like any images.
+
+### Acceptance Criteria:
+
+ - I can see an empty heart to click and like the image. If I click the heart button I am prompted to login/signup modal

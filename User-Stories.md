@@ -170,6 +170,6 @@ On the modal, there will be a link that brings me to the login form.
  - As a logged in user, I would like for the Public Feed button to show any popular public figures’ photos, regardless if I’m following them or not.
 
 ### Acceptance Criteria:
- - Public Feed button should take me to a feed that consist of photos from accounts that are public and popular
+ - Public Feed button should take me to a feed that consist of photos from accounts that are public and popular.
 
  

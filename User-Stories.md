@@ -3,7 +3,6 @@ User Stories for Petsagram
 # Users
 
 ## Sign up
-
  - As a new user, I would like to be able to sign up and create a new account, so I can start sharing images and following users I like.
 
 ### Acceptance Criteria:
@@ -13,7 +12,7 @@ User Stories for Petsagram
  - When I submit the form with valid data, a new account is created and I am redirected to a public feed showing recent images.
  - When I submit the form with invalid data, I will receive one or more error messages indicating why the data is invalid, and the form will be populated with my previous entries, except for the password field.
 
-## Login 
+## Log In 
  - As a registered user, I want to be able to log in to my account, so that I can share images, like and comment on other user’s images, and follow other users.
 ### Acceptance Criteria:
  - When I open the app, I am greeted by a splash page with a login form.
@@ -23,6 +22,21 @@ On the modal, there will be a link that brings me to the login form.
  - When I submit the form with valid data, I will be logged in to my account and redirected to a feed of recent images.
  - When I submit the form with invalid data, I will receive one or more error messages indicating why the data is invalid, and the form will be populated with my previous entries, except for the password field.
 
+## Log Out
+ - As a registered and logged-in user, I want to be able to log out of my account, so that no one else with access to the device I am using can use my account.
 
+### Acceptance Criteria:
+ - In the nav bar, there will be a dropdown menu, with an option to log out.
+ - When I click the logout button, I will be logged out of my account and redirected to the login form page.
 
+# Images/Posts
+
+## Post Image/Post
+ - As a user I want to be able to post images/post, I want to be able to share my experiences to the masses.
+
+### Acceptance Criteria:
+ - There will be a button on the nav bar so when I click it, it will bring me to the form component that will have the necessary inputs for me to make a post.
+ - In the modal or component there will be a button for me to submit my Image/post
+ - The inputs for pictures and bio will be required, if they are left empty error message will appear above the form stating if there are form errors
+ - To exit out of the form page without submitting there will be a home button for me to exit out of the form component.
 

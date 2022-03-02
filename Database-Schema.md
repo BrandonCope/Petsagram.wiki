@@ -53,7 +53,7 @@
 - `user_id` references `users` Table
 - `image_id` references `images` Table
 
-## Following Feed
+## follows
 | column name | data type | details |
 | ----------- | ----------- | -----------|
 | id | integer | not null, primary key |

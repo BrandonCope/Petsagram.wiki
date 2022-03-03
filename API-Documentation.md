@@ -31,7 +31,7 @@ This web app uses the following API routes to dynamically update the page to cre
    - Get all the likes from our database from the table likes
  - POST "/images/:image_id"
    - Post a like into our database to the table likes with the given image_id
- - DLETE "/:id"
+ - DELETE "/:id"
    - Delete a record off of our database from the table likes
 
 ## follows

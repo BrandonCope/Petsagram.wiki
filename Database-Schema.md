@@ -1,5 +1,5 @@
 # Schema
-![](https://user-images.githubusercontent.com/69406415/156451368-483447c9-49b5-4663-8b7d-51c7a1bd136c.png)
+![](https://user-images.githubusercontent.com/91238232/156654609-77fe7995-fb3b-42ed-ac55-0db30ecad135.png)
 
 # Tables
 

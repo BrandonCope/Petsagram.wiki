@@ -57,10 +57,10 @@
 | column name | data type | details |
 | ----------- | ----------- | -----------|
 | id | integer | not null, primary key |
-| host_id | integer | not null, foreign key |
-| follower_id | integer | not null, foreign key |
+| target_id | integer | not null, foreign key |
+| user_id | integer | not null, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-- `host_id` references `users` Table
-- `follower_id` references `users` Table
+- `target_id` references `users` Table
+- `user_id` references `users` Table

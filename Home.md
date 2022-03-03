@@ -19,3 +19,7 @@ Schema of how our PostgreSQL database will be set up
 ## [API Documentation](https://github.com/BrandonCope/insta_clone/wiki/API-Documentation)
 
 API routes that will be used by our backend server
+
+## [Frontend Routes](https://github.com/BrandonCope/insta_clone/wiki/Frontend-Routes)
+
+Frontend Routes that the client can access while interacting with Petsagram app

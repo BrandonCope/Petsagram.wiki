@@ -15,3 +15,7 @@ List of user stories for each MVP
 ## [Database Schema](https://github.com/BrandonCope/insta_clone/wiki/Database-Schema)
 
 Schema of how our PostgreSQL database will be set up
+
+## [API Documentation](https://github.com/vernfongchao/insta_clone/wiki/API-Documentation)
+
+API routes that will be used by our backend server

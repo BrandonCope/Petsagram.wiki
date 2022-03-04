@@ -20,12 +20,16 @@
 
 ### Nav (Logged in)
  - GET “/”
- - GET “/profile/:user_id
+ - GET “/profile/:user_id"
 
 ### Home
  - “/”
    - GET “/”
-   - GET “/profile/:user_id
+   - GET “/profile/:user_id"
+
+### Profile Page
+ - "/profile/:user_id"
+   - GET "/"
 
 ### 404 Page
  - “/404-notfound”

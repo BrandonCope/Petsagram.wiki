@@ -1,8 +1,8 @@
-Frontend route
+## Frontend route
 	
-Landing page(only not logged in)
-“/”
-GET “/”
+### Landing page(only not logged in)
+ - “/”
+   -GET “/”
 GET “/sign-up”
 
 Signup

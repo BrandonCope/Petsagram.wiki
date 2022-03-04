@@ -1,5 +1,5 @@
-## Frontend route
-	
+## Frontend Routes for Petsagram
+	 
 ### Landing page(only not logged in)
  - “/”
    - GET “/”

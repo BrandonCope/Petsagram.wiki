@@ -48,7 +48,7 @@
       },
     }
   },
-  likeState: 
+  likeState: b
   {
   1: {
     id:1,
@@ -63,45 +63,8 @@
   },
   followsState: 
   {
-    1: {
-      id:1,
-      target_id:2
-      user_id:1,
-      target: {
-        id: 2,
-        username:
-      },
-      user: {
-        id: 1,
-        username:
-      }
-    },
-    2: {
-      id:2,
-      target_id:1
-      user_id:2
-      target: {
-        id: 1,
-        username: Demo-lition
-      },
-      user: {
-        id: 2,
-        username: Demo2
-      }
-    },
-    3: {
-      id:3,
-      target_id:1
-      user_id:3
-      target: {
-        id: 1,
-        username: Demo-lition
-      },
-      user: {
-        id: 3,
-        username: Demo3
-      }	
-    }
+    followers:[users]
+    followed_by: [users]
   }
 }
 ```

@@ -2,8 +2,8 @@
 	
 ### Landing page(only not logged in)
  - “/”
-   -GET “/”
-GET “/sign-up”
+   - GET “/”
+   - GET “/sign-up”
 
 Signup
 “/sign-up”

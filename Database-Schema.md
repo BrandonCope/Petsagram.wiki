@@ -7,8 +7,8 @@
 | column name | data type | details |
 | ----------- | ----------- | -----------|
 | id | integer | not null, primary key |
-| email | string | not null, min_length: 3, indexed, unique |
-| username | string | not null, min_length: 4, max_length: 20, indexed, unique |
+| email | string | not null, indexed, unique |
+| username | string | not null, max_length: 40, indexed, unique |
 | hashed_password | string | not null|
 | created_at | datetime | not null |
 | updated_at | datetime | not null |

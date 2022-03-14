@@ -2,7 +2,7 @@ Welcome to the insta_clone wiki!
 
 This project is based off of [Instagram](https://www.instagram.com/)
 
-Petsagram, a [Instagram](https://www.instagram.com/) clone, is a social media, platform that allows people to share their memories to the masses.
+Petsagram, a [Instagram](https://www.instagram.com/) clone, is a social media, platform that allows people to share their memories to the masses of their pets.
 
 ## [Feature List](https://github.com/BrandonCope/insta_clone/wiki/MVP-Feature-List)
 

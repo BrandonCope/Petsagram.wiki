@@ -16,14 +16,14 @@ List of user stories for each MVP
 
 Schema of how our PostgreSQL database will be set up
 
-## [API Documentation](https://github.com/BrandonCope/insta_clone/wiki/API-Documentation)
+## [API Documentation](https://github.com/BrandonCope/Petsagram/wiki/API-Documentation)
 
 API routes that will be used by our backend server
 
-## [Frontend Routes](https://github.com/BrandonCope/insta_clone/wiki/Frontend-Routes)
+## [Frontend Routes](https://github.com/BrandonCope/Petsagram/wiki/Frontend-Routes)
 
 Frontend Routes that the client can access while interacting with Petsagram app
 
-## [Redux State Shape](https://github.com/BrandonCope/insta_clone/wiki/Redux-State-Shape)
+## [Redux State Shape](https://github.com/BrandonCope/Petsagram/wiki/Redux-State-Shape)
 
 Petsagrams's redux state shape for our react frontend
